@@ -13,7 +13,7 @@ A simple, file-based Library Management System built in Java. It supports ingest
 
 ## Quick Start
 1. Clone the repo
-   - `git clone https://github.com/divyapatil711/Libraray-Management-System-in-Java`
+   - `https://github.com/DrashtiNavadiya/Libraray-Management-System-in-Java.git`
    - `cd Libraray-Management-System-in-Java`
 2. Build and Run
    - From an IDE: run `Main` in `src/Main.java`
